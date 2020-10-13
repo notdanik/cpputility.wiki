@@ -1,1 +1,1 @@
-foot
+# This wiki is currently in progress!
