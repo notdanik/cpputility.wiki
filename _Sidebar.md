@@ -9,4 +9,4 @@
 - _..._
 
 **Other features**
-- _..._
+- [Definitions](https://github.com/notdanik/cpputility/wiki/definitions)
